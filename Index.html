@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Мой сайт — Главная</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page">
+  <header class="header page__header">
+    <div class="container header__inner">
+      <a class="logo header__logo" href="index.html">MySite</a>
+      <nav class="nav header__nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О проекте</a></li>
+          <li class="nav__item"><a class="nav__link" href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main page__main">
+    <section class="hero main__section hero--large" id="hero">
+      <div class="container hero__inner">
+        <h1 class="hero__title">Добро пожаловать на сайт</h1>
+        <p class="hero__lead">Пример многостраничного сайта, оформленного по методологии БЭМ.</p>
+        <a class="button hero__button" href="#features">Узнать больше</a>
+      </div>
+    </section>
+
+    <section class="features main__section" id="features">
+      <div class="container features__inner">
+        <h2 class="features__title">Что внутри</h2>
+        <ul class="features__list">
+          <li class="features__item feature">
+            <h3 class="feature__title">Адаптивный дизайн</h3>
+            <p class="feature__text">Сайт корректно отображается на любых устройствах.</p>
+          </li>
+          <li class="features__item feature">
+            <h3 class="feature__title">Чистая структура</h3>
+            <p class="feature__text">Классы организованы по БЭМ — удобно поддерживать и расширять.</p>
+          </li>
+          <li class="features__item feature">
+            <h3 class="feature__title">Многостраничность</h3>
+            <p class="feature__text">Минимум 3 страницы: главная, о проекте и контакты.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="showcase main__section" id="showcase">
+      <div class="container showcase__inner">
+        <h2 class="showcase__title">Демо и скриншоты</h2>
+        <div class="gallery showcase__gallery">
+          <figure class="gallery__item">
+            <figcaption class="gallery__caption">Пример интерфейса</figcaption>
+          </figure>
+          <figure class="gallery__item">
+            <figcaption class="gallery__caption">Ещё пример</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer page__footer">
+    <div class="container footer__inner">
+      <p class="footer__text"><span class="footer__year">2025</span> MySite.</p>
+      <nav class="footer__nav">
+        <a class="footer__link" href="privacy.html">Политика конфиденциальности</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    const observer=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('animate--visible')}})},{threshold:0.2});
+    document.querySelectorAll('.animate').forEach(el=>observer.observe(el));
+    // Простая навигация: добавить класс active при клике (демо)
+    document.querySelectorAll('.nav__link').forEach(function(link){
+      if(link.href === location.href || link.getAttribute('href') === location.pathname.split('/').pop()){
+        link.classList.add('nav__link--active');
+      }
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Контакты — MySite</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="page page--contact">
+  <header class="header page__header">
+    <div class="container header__inner">
+      <a class="logo header__logo" href="index.html">MySite</a>
+      <nav class="nav header__nav">
+        <ul class="nav__list">
+          <li class="nav__item"><a class="nav__link" href="index.html">Главная</a></li>
+          <li class="nav__item"><a class="nav__link" href="about.html">О проекте</a></li>
+          <li class="nav__item"><a class="nav__link" href="contact.html">Контакты</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main page__main">
+    <section class="contact main__section">
+      <div class="container contact__inner">
+        <h1 class="contact__title">Связаться с нами</h1>
+        <form class="form contact__form" action="#" method="POST">
+          <label class="form__row">
+            <span class="form__label">Имя</span>
+            <input class="form__control" type="text" name="name" required>
+          </label>
+          <label class="form__row">
+            <span class="form__label">E-mail</span>
+            <input class="form__control" type="email" name="email" required>
+          </label>
+          <label class="form__row">
+            <span class="form__label">Сообщение</span>
+            <textarea class="form__control" name="message" rows="6" required></textarea>
+          </label>
+          <button class="button form__submit" type="submit">Отправить</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer page__footer">
+    <div class="container footer__inner">
+      <p class="footer__text">MySite</p>
+    </div>
+  </footer>
+</body>
+</html>
